@@ -31,10 +31,10 @@ Source Tree Overview
 ‘ProjectEroica/Config’
 ‘DefaultEditor.ini’, ‘DefaultEngine.ini’:
 #Contains the default collision values, default game mode, default map and their parameter values.
-‘DefaultGame.ini’:
-#Stores project ID.
-‘DefaultInput.ini’:
-		#Stores default scale parameter.
+
+‘DefaultGame.ini’:#Stores project ID.
+
+‘DefaultInput.ini’:#Stores default scale parameter.
 
 Contains all the C++ Code for the project
 2. ‘ProjectEroica/Source/’
@@ -71,17 +71,21 @@ Contains all the C++ Code for the project
 3. ‘ProjectEroica/Content’
 ‘Art_Assests/’:	
 #Art assets displays the Kisaskeleton, KisaSkeletion mesh, blueprints animations for character. KisaSkeleton is a digital hierarchical framework that is used to define bones or joints in a character and in many ways mimics a real biological skeleton. KisaSkeleton Mesh displays a set of polygons and a hierarchical set of interconnected bones.  Animation Blueprint is a specialized Blueprint that controls the animation of a Skeletal Mesh. Graphs are edited inside of the Animation Blueprint Editor, where you can perform animation blending, directly control the bones of a Skeleton, or setup logic that will ultimately define the final animation pose for a Skeletal Mesh to use per frame.
-      ‘Blueprints/’:		
+
+‘Blueprints/’:		
 #The Animation Blueprint is inherent from the AnimInstance. In Blueprints, it contains Character Blueprints, PassablePlatform Blueprints, Weapon Blueprints, and Enemy Blueprints. The character blueprints has two inputs, damage type and damage. When there is any damage attacking to the character, create a damage widget, set the float damage and target, and then add to the view port. Finally, play the Damage UI animations. The passable blueprints makes the character be able to jump through the board. The enemy blueprints contains an AI Bot. When enemy hits the character, character’s health bar will decrease. When enemy gets hit, then enemy health bar will decrease.
+
 ‘Geometry/Meshes/’	:
 #Meshes are made up of two parts: A set of polygons composed to make up the surface of the Skeletal Mesh, and a hierarchical set of interconnected bones which can be used to animate the vertices of the polygons.
+
 ‘Mannequin/’:
 #Mannequin contains of the art assets and blueprint file for character design. Basically Mannequin is a skeleton compatible with animation retargeting, it contains material IDs for each part of the model, allowing for easy colorization to create identifiable enemies, factions, team colors.
+
 ‘UI/’:			
 #In UI, it contains HUD UI and Damage UI. The HUD UI display the player hp and mp as well as the enemy hp and mp. The player HP and MP is tied to be getplayerMP and get getplayerHP functions. The enemy MP and HP is tied to the getEnemyMP and get EnemyHP functions. The Damage UI displays the amount of the damage of a player takes once that player has been successfully attacked. The amount of damage displayed is tied to getDamage function.
+
 ‘Map_Assets/’:
 #The Map Asset has Blueprint, Materials, Mesh, Texture, Shipmap.umap, and Shipmapbuildata.uasset. The blueprint contains all the actor blueprints used in the ship map, such as gear rotation. The gear in shipmap can rotate 360 degree clockwise automatically. Material contains all of the materials to build the ship map, such as gear, board, ship body and ocean. Mesh contains all of the mesh assets used in map. Texture contains image assets used in material to apply to surfaces. ShipMap.umap is the functionality that we can click to open shipmap. Shipmap-builddata build data for shipmap.
-	
 	
 3.1 ‘ProjectEroica/Content/Art_Assests/’
 ‘Animations/’:
