@@ -11,8 +11,10 @@ Here is the directory structure that you should see in ‘ProjectEroica/’:
 
 ‘Config/’:
 #Contains all of the object and variable default values.
+
 ‘Content/’:  
 #Contains all the assets for the base engine. This includes                                                             map, skeleton, mesh and animation blueprints for character.
+
 ‘Source/’:	
 #Source code for ProjectEroica contains all the codes about functionality of the character and game.
 ‘ProjectEroica.uproject/’	
