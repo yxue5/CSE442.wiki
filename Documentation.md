@@ -6,14 +6,16 @@ Introduction
 Getting Started
 	Before you get start, make sure you have Visual Studio and Unreal Engine installed in your work station.
 Fetch the entire source from https://github.com/yxue5/CSE442 and extract it.
+
 Here is the directory structure that you should see in ‘ProjectEroica/’:
+
 ‘Config/’:
 #Contains all of the object and variable default values.
-			‘Content/’:  
-#Contains all the assets for the base                                                                engine. This includes map, skeleton, mesh and animation blueprints for character.
+‘Content/’:  
+#Contains all the assets for the base engine. This includes                                                             map, skeleton, mesh and animation blueprints for character.
 ‘Source/’:	
 #Source code for ProjectEroica contains all the codes about functionality of the character and game.
-			‘ProjectEroica.uproject’	
+‘ProjectEroica.uproject/’	
 #Execute file of ProjectEroica.
 
 Right click the ‘ProjectEroica.uproject’ file and select “Generate Visual Studio project files”. Now you will see a ‘ProjectEroica.sln’ show up on your current directory. Then open ‘ProjectEroica.sln’ by Visual Studio and build it. After this, you will be able to open ‘ProjectEroica.uproject’ by Unreal Engine.
