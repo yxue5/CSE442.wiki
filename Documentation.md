@@ -9,14 +9,11 @@ Fetch the entire source from https://github.com/yxue5/CSE442 and extract it.
 
 Here is the directory structure that you should see in ‘ProjectEroica/’:
 
-‘Config/’:
-#Contains all of the object and variable default values.
+‘Config/’: #Contains all of the object and variable default values.
 
-‘Content/’:  
-#Contains all the assets for the base engine. This includes                                                             map, skeleton, mesh and animation blueprints for character.
+‘Content/’: #Contains all the assets for the base engine. This includes                                                             map, skeleton, mesh and animation blueprints for character.
 
-‘Source/’:	
-#Source code for ProjectEroica contains all the codes about functionality of the character and game.
+‘Source/’: #Source code for ProjectEroica contains all the codes about functionality of the character and game.
 ‘ProjectEroica.uproject/’	
 #Execute file of ProjectEroica.
 
