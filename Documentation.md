@@ -14,8 +14,8 @@ Here is the directory structure that you should see in ‘ProjectEroica/’:
 ‘Content/’: #Contains all the assets for the base engine. This includes                                                             map, skeleton, mesh and animation blueprints for character.
 
 ‘Source/’: #Source code for ProjectEroica contains all the codes about functionality of the character and game.
-‘ProjectEroica.uproject/’	
-#Execute file of ProjectEroica.
+
+‘ProjectEroica.uproject/’: #Execute file of ProjectEroica.
 
 Right click the ‘ProjectEroica.uproject’ file and select “Generate Visual Studio project files”. Now you will see a ‘ProjectEroica.sln’ show up on your current directory. Then open ‘ProjectEroica.sln’ by Visual Studio and build it. After this, you will be able to open ‘ProjectEroica.uproject’ by Unreal Engine.
 To play the game, simply click the triangle button and then you can start the game.
