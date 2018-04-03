@@ -10,7 +10,7 @@ Adding materials and programming maps for the game to run in.
 
 ## Code Reviews:
 
-All Class/Component directly connected to the Character class such as Attacks, Weapons or Stats: Yang Xue
+All Class/Component directly connected to the Character's functionality such as Attacks, Weapons or Stats: Yang Xue
 
 All User Interface Code: Jie Lin
 
