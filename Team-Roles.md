@@ -1,15 +1,17 @@
-## Team Roles: 
+## Team Roles:
+### Yang:
+programming Character Logic such as Character Attacks, reactions to attacks, movement, sounds, and AI. Basically I'm tasked withed bringing the character to life.
 
-Yang:  
-programming Character Logic such as Character Attacks, reactions to attacks, movement, sounds, and AI.
-
-Jie:  
+### Jie:
 programming User Interfaces such as main menu.
 
-Xinyu:  
+### Xinyu:
 Adding materials and programming maps for the game to run in.
 
 ## Code Reviews:
-Any Class/Component directly connected to the Character class such as Weapon or Stats: Yang Xue  
-UI Code: Jie Lin  
-Map/Platform Code: Xinyu Chen  
+
+All Class/Component directly connected to the Character class such as Attacks, Weapons or Stats: Yang Xue
+
+All User Interface Code: Jie Lin
+
+All Map/Platform Code: Xinyu Chen
