@@ -28,7 +28,7 @@ Target:
 The target is to test the doubled sided collision of the platform directly above the spawn location of the player. The platform should allow players to pass through it during an upwards jump, while also allowing players to land on their way down.
 
 Testing Procedure: 
-As a game player I will hit the blue start button at the center of the Main Menu Screen to begin the game. When I start the game, I will see a knight character with a sword, black armor, and red hair as well as another knight character with the same appearance to the left of this character. The knight on the right that starts out facing me is the character I possess. This current stance my character is in is called Idle. Press the up key.
+On the main menu screen, use the mouse to click on the blue start button at the center of the Main Menu Screen. This will start the game, where you will possess the knight character on the right. Now, press the up key.
 
 Expected Outcome: 
 The character should change its animation to a jumping animation and begin moving upwards. It should go through the platform on its way up. After the jump has hit its apex and the character begins falling again, the platform should block the characters fall and the character should land on the platform. 
